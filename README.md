@@ -1,17 +1,20 @@
 # XSOverlay OSC Chatbox Plugin
 
-If you use [XSOverlay](https://store.steampowered.com/app/1173510/XSOverlay/) and want OSC chatbox functionality, or you're migrating from [OVR Toolkit](https://store.steampowered.com/app/1068820/OVR_Toolkit/)'s,
-this plugin is for you!
-
-The plugin uses [BepInEx](https://docs.bepinex.dev/index.html) to add our own chatbox above the keyboard!
+This plugin added OSC chatbox functionality to the Unity version of XSOverlay's keyboard.
+It uses [BepInEx](https://docs.bepinex.dev/index.html) to do all the modding things.
 
 > [!IMPORTANT]
-> Last tested build: Build 680. \
-> This is an unofficial plugin! Things will break! \
-> *(do not report bugs to the developers without removing your plugins first!)*
+> Final working build: Build 680 (`previous` steam branch). \
+> Yo... 
+> The XSOverlay beta branch has official OSC chatbox support now, making this plugin defunct. So long and thanks for all the fish or whatever they say.
 
-> [!IMPORTANT]
-> The XSOverlay beta branch has official OSC chatbox support now, making this plugin defunct. You can still use it on the stable release for now
+
+### Uninstall / Remove
+
+Removing the plugin can be done in one of two ways:
+- Run the powershell script above and select `Remove` (option 3)
+- Follow the manual install steps below in reverse order. Delete `BepInEx`, `doorstop_config.ini`, `winhttp.dll` and other non
+  overlay files from your XSOverlay folder. Or simply delete the folder and verify your files through Steam.
 
 ## Preview
 
@@ -116,13 +119,6 @@ If the powershell script isn't working for you or you have other trouble, use th
     - **Make sure you have done the second part.** if you dont then you will have a quite useless plugin :L
     - or set it yourself: `HideManagerGameObject = true`
 4. Start XSOverlay
-
-### Uninstall / Remove
-
-Removing the plugin can be done in one of two ways:
-- Run the powershell script above and select `Remove` (option 3)
-- Follow the manual install steps in reverse order. Delete `BepInEx`, `doorstop_config.ini`, `winhttp.dll` and other non
-  overlay files from your XSOverlay folder.
 
 ## Contributions/build from source
 
